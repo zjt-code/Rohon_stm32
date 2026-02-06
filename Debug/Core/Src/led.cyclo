@@ -1,0 +1,2 @@
+../Core/Src/led.c:7:13:led_set_state	7
+../Core/Src/led.c:33:6:led_set_battery_level	4

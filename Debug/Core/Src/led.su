@@ -1,0 +1,2 @@
+../Core/Src/led.c:7:13:led_set_state	16	static
+../Core/Src/led.c:33:6:led_set_battery_level	16	static

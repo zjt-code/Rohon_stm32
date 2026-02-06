@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "ina219.h": "c",
+        "led.h": "c"
+    }
+}
